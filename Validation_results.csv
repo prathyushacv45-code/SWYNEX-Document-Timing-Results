@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal binary input combinations,16 cases checked,16 cases passed,PASS,task4_waveform.png
+T02,Missing input value,Missing value should be flagged,Not yet tested,NOT TESTED,Not available
+T03,Invalid binary input value 2,Invalid value should be rejected,Not yet tested,NOT TESTED,Not available
